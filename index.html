@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Sky — Albums &amp; Memories</title>
+<meta name="description" content="A private sky-blue home for our albums, photos, and memories.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sky-noise" aria-hidden="true"></div>
+<div class="cloud-field" aria-hidden="true">
+  <svg class="cloud cloud--a" data-depth="0.15" viewBox="0 0 200 90" xmlns="http://www.w3.org/2000/svg"><path d="M40 65c-16 0-28-11-28-25S24 15 40 15c3-13 15-22 29-22 15 0 27 10 30 24 15 1 27 13 27 28s-13 27-28 27H40z"/></svg>
+  <svg class="cloud cloud--b" data-depth="0.3" viewBox="0 0 200 90" xmlns="http://www.w3.org/2000/svg"><path d="M40 65c-16 0-28-11-28-25S24 15 40 15c3-13 15-22 29-22 15 0 27 10 30 24 15 1 27 13 27 28s-13 27-28 27H40z"/></svg>
+  <svg class="cloud cloud--c" data-depth="0.08" viewBox="0 0 200 90" xmlns="http://www.w3.org/2000/svg"><path d="M40 65c-16 0-28-11-28-25S24 15 40 15c3-13 15-22 29-22 15 0 27 10 30 24 15 1 27 13 27 28s-13 27-28 27H40z"/></svg>
+  <svg class="cloud cloud--d" data-depth="0.22" viewBox="0 0 200 90" xmlns="http://www.w3.org/2000/svg"><path d="M40 65c-16 0-28-11-28-25S24 15 40 15c3-13 15-22 29-22 15 0 27 10 30 24 15 1 27 13 27 28s-13 27-28 27H40z"/></svg>
+</div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__brand">
+    <span class="nav__mark">☁</span> Our&nbsp;Sky
+  </a>
+  <nav class="nav__links">
+    <a href="#home">Home</a>
+    <a href="#albums">Albums</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#contact">Get in touch</a>
+    <a href="#add" class="nav__cta">Add a memory</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero__eyebrow">Est. <span id="startDate">our first day</span></p>
+    <h1 class="hero__title">
+      Two hearts,<br> <em>one sky.</em>
+    </h1>
+    <p class="hero__subtitle">Every album, every photo, every small moment we didn't want to lose — kept here, under the same sky-blue sky.</p>
+    <div class="hero__actions">
+      <a href="#albums" class="btn btn--primary">View our albums</a>
+      <a href="#add" class="btn btn--ghost">Add a memory</a>
+    </div>
+    <div class="hero__stats" id="heroStats">
+      <button type="button" class="hero__stat" data-scroll-to="#albums"><strong id="statAlbums">0</strong><span>albums</span></button>
+      <button type="button" class="hero__stat" data-scroll-to="#albums"><strong id="statPhotos">0</strong><span>photos</span></button>
+      <button type="button" class="hero__stat" data-scroll-to="#timeline"><strong id="statMemories">0</strong><span>memories</span></button>
+    </div>
+    <a href="#albums" class="hero__scroll" aria-label="Scroll to albums">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- HOME / ABOUT -->
+  <section class="section" id="home">
+    <div class="section__head">
+      <p class="section__eyebrow">01 — Home</p>
+      <h2 class="section__title">Us, from the beginning</h2>
+    </div>
+    <div class="about-grid">
+      <article class="about-card">
+        <div class="about-card__photo-wrap">
+          <img class="about-card__photo" id="aboutPhoto1" src="" alt="" hidden>
+          <div class="about-card__photo-empty" id="aboutPhoto1Empty">☁</div>
+        </div>
+        <div class="file-field about-card__upload">
+          <input type="file" id="aboutPhotoInput1" accept="image/*" class="file-input">
+          <label for="aboutPhotoInput1" class="file-field__btn">Upload photo</label>
+        </div>
+        <h3 contenteditable="true" spellcheck="false" data-store="aboutName1">Your Name</h3>
+        <p class="about-card__label">Childhood</p>
+        <p contenteditable="true" spellcheck="false" data-store="aboutChildhood1">Click here and write a little about where you grew up, your family, and what you were like as a kid.</p>
+        <p class="about-card__label">Our life together</p>
+        <p contenteditable="true" spellcheck="false" data-store="aboutLife1">Click here and write about your life now, and what your love story looks like from your side.</p>
+      </article>
+      <article class="about-card">
+        <div class="about-card__photo-wrap">
+          <img class="about-card__photo" id="aboutPhoto2" src="" alt="" hidden>
+          <div class="about-card__photo-empty" id="aboutPhoto2Empty">☁</div>
+        </div>
+        <div class="file-field about-card__upload">
+          <input type="file" id="aboutPhotoInput2" accept="image/*" class="file-input">
+          <label for="aboutPhotoInput2" class="file-field__btn">Upload photo</label>
+        </div>
+        <h3 contenteditable="true" spellcheck="false" data-store="aboutName2">Their Name</h3>
+        <p class="about-card__label">Childhood</p>
+        <p contenteditable="true" spellcheck="false" data-store="aboutChildhood2">Click here and write a little about where they grew up, their family, and what they were like as a kid.</p>
+        <p class="about-card__label">Our life together</p>
+        <p contenteditable="true" spellcheck="false" data-store="aboutLife2">Click here and write about your life now, and what your love story looks like from their side.</p>
+      </article>
+    </div>
+    <p class="about-hint">Click any text above to edit it, or click a photo to change it — it's saved automatically on this device.</p>
+  </section>
+
+  <!-- ALBUMS -->
+  <section class="section" id="albums">
+    <div class="section__head">
+      <p class="section__eyebrow">02 — Albums</p>
+      <h2 class="section__title">A shelf of our skies</h2>
+      <button class="btn btn--outline" id="newAlbumBtn" type="button">+ New album</button>
+    </div>
+    <div class="albums-grid" id="albumsGrid"><!-- album cards injected --></div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section section--pale" id="timeline">
+    <div class="section__head">
+      <p class="section__eyebrow">03 — Timeline</p>
+      <h2 class="section__title">Our flight path</h2>
+      <button class="btn btn--outline" id="newMemoryBtn" type="button">+ Add memory</button>
+    </div>
+    <div class="flightpath" id="flightpath">
+      <svg class="flightpath__line" viewBox="0 0 4 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M2,0 C 40,120 -36,180 2,300 C 40,420 -36,480 2,600" />
+      </svg>
+      <ol class="timeline" id="timelineList"><!-- memory entries injected --></ol>
+    </div>
+  </section>
+
+  <!-- ADD MEMORY -->
+  <section class="section" id="add">
+    <div class="section__head">
+      <p class="section__eyebrow">04 — Keep this one</p>
+      <h2 class="section__title">Add a memory</h2>
+    </div>
+    <form class="memory-form" id="memoryForm" novalidate>
+      <div class="field">
+        <label for="mTitle">Title</label>
+        <input id="mTitle" name="title" type="text" placeholder="A rainy afternoon in the city" required>
+      </div>
+      <div class="field field--row">
+        <div>
+          <label for="mDate">Date</label>
+          <input id="mDate" name="date" type="date" required>
+        </div>
+        <div>
+          <label for="mAlbum">Album</label>
+          <select id="mAlbum" name="album"><option value="">No album</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="mImage">Photo <span>(optional)</span></label>
+        <div class="file-field">
+          <input type="file" id="mImage" name="image" accept="image/*" class="file-input">
+          <label for="mImage" class="file-field__btn">Choose photo</label>
+          <span class="file-field__name" id="mImageName">No file chosen</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="mNote">What happened?</label>
+        <textarea id="mNote" name="note" rows="4" placeholder="Tell the future us about it…" required></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary">
+        <span class="btn__label">Save memory</span>
+      </button>
+      <p class="memory-form__status" id="formStatus" role="status"></p>
+    </form>
+  </section>
+
+  <!-- GET IN TOUCH -->
+  <section class="section section--pale" id="contact">
+    <div class="section__head">
+      <p class="section__eyebrow">05 — Get in touch</p>
+      <h2 class="section__title">Reach each other</h2>
+    </div>
+    <form class="memory-form contact-form" id="contactForm" novalidate>
+      <div class="field field--row">
+        <div>
+          <label for="cFrom">Who's writing?</label>
+          <select id="cFrom">
+            <option value="me">Me</option>
+            <option value="love">My love</option>
+          </select>
+        </div>
+        <div>
+          <label for="cSubject">Subject <span>(optional)</span></label>
+          <input id="cSubject" type="text" placeholder="Just thinking of you">
+        </div>
+      </div>
+      <div class="field">
+        <label for="cMessage">Message</label>
+        <textarea id="cMessage" rows="5" placeholder="Write what's on your mind…" required></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary">Send</button>
+      <p class="memory-form__status" id="contactStatus" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__swatches" aria-hidden="true">
+      <span style="background:#EAF6FF"></span>
+      <span style="background:#8FCBF2"></span>
+      <span style="background:#3E9FDB"></span>
+      <span style="background:#123A5C"></span>
+      <span style="background:#F2A6A0"></span>
+    </div>
+    <p>Our Sky — a quiet, private place for us. <span id="footerYear"></span></p>
+  </footer>
+</main>
+
+<!-- ALBUM MODAL -->
+<div class="modal" id="albumModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--wide" role="dialog" aria-modal="true" aria-labelledby="albumModalTitle">
+    <button class="modal__close" data-close aria-label="Close">✕</button>
+    <p class="modal__eyebrow" id="albumModalMeta"></p>
+    <h3 id="albumModalTitle"></h3>
+    <p class="modal__desc" id="albumModalDesc"></p>
+    <div class="album-images" id="albumModalImages"></div>
+    <form class="add-image-form" id="addImageForm">
+      <div class="file-field">
+        <input type="file" id="addImagePhoto" accept="image/*" class="file-input" required>
+        <label for="addImagePhoto" class="file-field__btn">Choose photo</label>
+        <span class="file-field__name" id="addImagePhotoName">No file chosen</span>
+      </div>
+      <input type="text" id="addImageCaption" placeholder="Caption (optional)">
+      <button type="submit" class="btn btn--small">Add photo</button>
+    </form>
+  </div>
+</div>
+
+<!-- NEW ALBUM MODAL -->
+<div class="modal" id="newAlbumModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="newAlbumTitle">
+    <button class="modal__close" data-close aria-label="Close">✕</button>
+    <h3 id="newAlbumTitle">New album</h3>
+    <form id="newAlbumForm">
+      <div class="field">
+        <label for="aTitle">Album title</label>
+        <input id="aTitle" type="text" placeholder="Our first trip" required>
+      </div>
+      <div class="field">
+        <label for="aDesc">Description <span>(optional)</span></label>
+        <textarea id="aDesc" rows="3" placeholder="Where, when, why it mattered…"></textarea>
+      </div>
+      <div class="field">
+        <label for="aCover">Cover photo <span>(optional)</span></label>
+        <div class="file-field">
+          <input type="file" id="aCover" accept="image/*" class="file-input">
+          <label for="aCover" class="file-field__btn">Choose photo</label>
+          <span class="file-field__name" id="aCoverName">No file chosen</span>
+        </div>
+      </div>
+      <button type="submit" class="btn btn--primary">Create album</button>
+    </form>
+  </div>
+</div>
+
+<!-- NEW MEMORY MODAL (quick-add, same fields as the full form below) -->
+<div class="modal" id="newMemoryModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="newMemoryTitle">
+    <button class="modal__close" data-close aria-label="Close">✕</button>
+    <h3 id="newMemoryTitle">Add a memory</h3>
+    <form id="newMemoryForm" novalidate>
+      <div class="field">
+        <label for="qmTitle">Title</label>
+        <input id="qmTitle" type="text" placeholder="A rainy afternoon in the city" required>
+      </div>
+      <div class="field field--row">
+        <div>
+          <label for="qmDate">Date</label>
+          <input id="qmDate" type="date" required>
+        </div>
+        <div>
+          <label for="qmAlbum">Album</label>
+          <select id="qmAlbum"><option value="">No album</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="qmImage">Photo <span>(optional)</span></label>
+        <div class="file-field">
+          <input type="file" id="qmImage" accept="image/*" class="file-input">
+          <label for="qmImage" class="file-field__btn">Choose photo</label>
+          <span class="file-field__name" id="qmImageName">No file chosen</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="qmNote">What happened?</label>
+        <textarea id="qmNote" rows="4" placeholder="Tell the future us about it…" required></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary">Save memory</button>
+    </form>
+  </div>
+</div>
+
+<!-- MEMORY DETAIL MODAL (opens when a timeline entry is clicked) -->
+<div class="modal" id="memoryModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="memoryModalTitle">
+    <button class="modal__close" data-close aria-label="Close">✕</button>
+    <p class="modal__eyebrow" id="memoryModalDate"></p>
+    <h3 id="memoryModalTitle"></h3>
+    <img class="memory-modal__img" id="memoryModalImg" src="" alt="" hidden>
+    <p class="modal__desc" id="memoryModalNote"></p>
+    <button type="button" class="timeline-item__album memory-modal__album" id="memoryModalAlbum" hidden></button>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" data-close aria-label="Close">✕</button>
+  <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <img class="lightbox__img" id="lightboxImg" src="" alt="">
+  <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next photo">›</button>
+  <p class="lightbox__caption" id="lightboxCaption"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
